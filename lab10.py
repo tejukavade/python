@@ -18,7 +18,7 @@ while True:
 
     choice = input("Enter your choice (1-10): ").strip()
 
-    # 1. Add product
+    # 1. ===========Add product============
     if choice == "1":
         name = input("Enter product name: ").strip()
 
@@ -39,7 +39,7 @@ while True:
         except ValueError:
             print("Invalid price or quantity.")
 
-    # 2. Delete product
+    # 2. ============Delete product=========
     elif choice == "2":
         name = input("Enter product name to delete: ").strip()
 
@@ -54,7 +54,7 @@ while True:
         else:
             print("Product not found.")
 
-    # 3. Update product price
+    # 3. =========Update product price===========
     elif choice == "3":
         name = input("Enter product name: ").strip()
 
@@ -75,7 +75,7 @@ while True:
         else:
             print("Product not found.")
 
-    # 4. Display all products
+    # 4. ===========Display all products===============
     elif choice == "4":
         if len(product_names) == 0:
             print("No products available.")
@@ -90,7 +90,7 @@ while True:
                     f"Quantity: {product_qty[i]}"
                 )
 
-    # 5. Search product by name
+    # 5. =========Search product by name==============
     elif choice == "5":
         name = input("Enter product name to search: ").strip()
 
@@ -105,7 +105,7 @@ while True:
         else:
             print("Product not found.")
 
-    # 6. Sort by price ascending
+    # 6. ============Sort by price ascending==================
     elif choice == "6":
         if len(product_names) == 0:
             print("No products available.")
@@ -126,7 +126,7 @@ while True:
                     f"Qty: {product_qty[i]}"
                 )
 
-    # 7. Sort by price descending
+    # 7. ================Sort by price descending===========
     elif choice == "7":
         if len(product_names) == 0:
             print("No products available.")
@@ -147,7 +147,7 @@ while True:
                     f"Qty: {product_qty[i]}"
                 )
 
-    # 8. Sort by name alphabetically
+    # 8.============= Sort by name alphabetically==========
     elif choice == "8":
         if len(product_names) == 0:
             print("No products available.")
@@ -168,7 +168,7 @@ while True:
                     f"Qty: {product_qty[i]}"
                 )
 
-    # 9. Costliest / Cheapest product
+    # 9============== Costliest===================
     elif choice == "9":
         if len(product_names) == 0:
             print("No products available.")
@@ -186,7 +186,7 @@ while True:
             print(f"Price: ₹{product_prices[cheap_index]:.2f}")
             print(f"Quantity: {product_qty[cheap_index]}")
 
-    # 10. Exit
+    # 10. ==============Exit===================
     elif choice == "10":
         print("Thank you! Exiting inventory system.")
         break
